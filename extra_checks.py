@@ -3,7 +3,6 @@ import copy
 import dis
 import json
 from pathlib import Path
-import statistics
 import sys
 import time
 import tracemalloc
