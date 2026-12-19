@@ -25,3 +25,54 @@ Use the records in `data/source.json` as a schema example. Supply unique citatio
 A deterministic, bounded routing policy supports lookup and tier comparison. Token-set similarity needs vocabulary overlap. Ties abstain.
 
 See [QA.md](QA.md) for measured results, review status and release limits.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["adaptive-retrieval-agent"]
+    root --> n0["qa/ (9 files): Project file"]
+    root --> n1["data/ (1 files): Datasets"]
+    root --> n2["common.py: Python source module"]
+    root --> n3["core.py: Core logic"]
+    root --> n4["domain.py: Python source module"]
+    root --> n5["evaluate.py: Python source module"]
+    root --> tests["Tests & Verification"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `adaptive-retrieval-agent` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 20 |
+| **Primary Languages** | Python (7) |
+| **Tests** | Included |
+| **CI / Workflows** | Not configured |
+| **License** | Not specified |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `data/` | Directory | 1 | Datasets and sample data |
+| `qa/` | Directory | 9 | Project directory |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `common.py` | File | 1 | Python source module |
+| `core.py` | File | 1 | Core logic and utilities |
+| `domain.py` | File | 1 | Python source module |
+| `evaluate.py` | File | 1 | Python source module |
+| `extra_checks.py` | File | 1 | Python source module |
+| `QA.md` | File | 1 | Documentation |
+| `README.md` | File | 1 | Project documentation |
+| `test_app.py` | File | 1 | Automated test module |
+| `test_domain.py` | File | 1 | Automated test module |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Run tests** | `python3 -m unittest discover -p 'test*.py'` |
